@@ -1,0 +1,388 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+.bg-color {
+  background-color: #000;
+}
+
+.navbar {
+  position: relative;
+  height: 100vh;
+  background-image: url("https://adamlobo.tv/wp-content/uploads/2024/11/Netflix-Image.jpg");
+  background-size: cover;
+  background-position: center;
+  color: white;
+}
+
+
+.navbar::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.6);
+}
+
+
+.navbar > * {
+  position: relative;
+  z-index: 2;
+}
+
+
+.shows {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  width: 90%;
+  max-width: 700px;
+}
+
+
+.shows h1 {
+  font-weight: bold;
+}
+
+.shows input,
+.shows button {
+  padding: 6px;
+  margin-top: 15px;
+}
+
+.shows button{
+  background-color: red;
+  color: white;
+}
+
+@media (min-width: 768px) {
+  .shows input {
+    width: 60%;
+  }
+
+  .shows button {
+    margin-left: 10px;
+    
+    
+    color: white;
+  }
+}
+
+
+.title {
+  position: absolute;
+  top: 20px;
+  left: 40px;
+  color: red;
+  font-weight: bold;
+}
+
+.signin {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+
+.signin button {
+  padding: 4px 10px;
+  border-radius: 7px;
+  background-color: red;
+  color: white;
+  cursor: pointer;
+}
+
+.signin select {
+  border-radius: 3px;
+  padding: 3px;
+}
+
+.carousel-inner img {
+  width: 500px;
+  height: 500px;
+}
+
+.cards {
+  width: 90%;
+  max-width: 1150px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  margin: 20px auto;
+  gap: 10px;
+}
+
+#card-1 {
+  background-color: rgb(26, 24, 72);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+#card-2 {
+  background-color: rgb(26, 24, 72);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+#card-3 {
+  background-color: rgb(26, 24, 72);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+#card-4 {
+  background-color: rgb(26, 24, 72);
+  color: white;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.icon-div {
+  display: flex;
+  align-items: flex-end;
+  justify-content: end;
+}
+
+.icon {
+  width: 50px;
+  height: 50px;
+  text-align: right;
+}
+
+body {
+  background: #000;
+  color: white;
+  font-family: Arial, sans-serif;
+  background-color: #000;
+}
+
+.section-title {
+  margin-left: 50px;
+  font-size: 26px;
+  color: white;
+}
+
+.testimonial-row {
+  display: flex;
+  gap: 20px;
+  padding: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+.testimonial-row::-webkit-scrollbar {
+  display: none;
+}
+
+.testimonial-card {
+  position: relative;
+  min-width: 200px;
+  transition: transform 0.3s;
+}
+
+.testimonial-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.testimonial-card:hover {
+  transform: scale(1.08);
+}
+
+.rank {
+  position: absolute;
+  bottom: -20px;
+  left: -10px;
+  font-size: 80px;
+  font-weight: bold;
+  color: black;
+  -webkit-text-stroke: 3px white;
+  z-index: 1;
+}
+
+.treding {
+  width: 90%;
+  max-width: 1200px;
+  margin: 5px auto;
+}
+
+.join {
+  margin: 10px 50px;
+  color: white;
+}
+
+.para {
+  text-align: center;
+  font-size: 17px;
+}
+
+.faq-container {
+  width: 90%;
+  margin: 15px auto;
+}
+
+details {
+  background-color: #2d2d2d;
+  color: white;
+  padding: 20px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
+
+summary {
+  list-style: none;
+  font-size: 22px;
+  cursor: pointer;
+  position: relative;
+}
+
+summary::after {
+  content: "+";
+  font-size: 28px;
+  position: absolute;
+  right: 0;
+  top: -18%;
+}
+
+details[open] summary::after {
+  content: "×";
+}
+
+.answer {
+  margin-top: 15px;
+  font-size: 18px;
+  line-height: 1.6;
+}
+
+.freq {
+  margin-left: 52px;
+  color: white;
+}
+
+.foot-middle {
+  text-align: center;
+  margin: 60px auto;
+}
+
+.foot-title {
+  color: white;
+  margin-bottom: 15px;
+}
+
+.foot-login button {
+  padding: 12px 18px;
+  background-color: red;
+  color: white;
+  font-weight: bold;
+  border-radius: 7px;
+}
+
+.foot-login input {
+  padding: 10px;
+  width: 100%;
+  max-width: 500px;
+  font-size: 19px;
+  border-radius: 4px;
+}
+
+.foot-help {
+  margin: 20px 68px;
+  color: bisque;
+}
+
+.foot-help a {
+  text-decoration: underline;
+  color: bisque;
+}
+
+.foot-gridC {
+  width: 70%;
+  display: flex;
+  justify-content: space-between;
+  margin: 40px;
+}
+
+.foot-gridC a {
+  color: #f8f2eb9b;
+  text-decoration: none;
+}
+
+.foot-gridC ul {
+  margin-top: 20px;
+}
+
+.foot-option select {
+  border-radius: 3px;
+  padding: 3px 18px;
+  text-align: center;
+}
+
+.foot-option form {
+  margin: 5px 70px;
+}
+
+.foot-end {
+  margin-top: 20px;
+  padding: 10px 72px;
+  padding-bottom: 150px;
+}
+
+.foot-end h6 {
+  color: cornsilk;
+}
+
+.last-item {
+  color: rgb(194, 192, 189);
+  font-size: 13px;
+  margin-top: 20px;
+}
+
+
+@media (max-width: 768px) {
+
+  .navbar {
+    height: 100vh;
+  }
+
+  .shows h1 {
+    font-size: 28px;
+  }
+
+  .shows h5 {
+    font-size: 16px;
+  }
+
+  .shows input {
+    width: 100%;
+  }
+
+  .signin {
+    right: 20px;
+    top: 15px;
+  }
+
+  .title {
+    left: 20px;
+    top: 15px;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .foot-gridC {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+}
+
